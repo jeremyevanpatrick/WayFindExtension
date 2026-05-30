@@ -1,6 +1,6 @@
 # Wayfind
 
-A minimal Chrome extension for checking directions to a location without leaving what you're doing. Click the toolbar icon, type a destination, and Google Maps opens in a new tab — already showing the route from your saved starting point.
+A minimal Chrome extension for checking directions to a location. Click the toolbar icon, type a destination, and Google Maps opens in a new tab — already showing the route from your saved starting point.
 
 ---
 
